@@ -4,12 +4,12 @@ The goal of this exercise is to retrieve data from an external source, store it 
 
 ## Goals
 
-    - Read the data from this graphql endpoint: https://swapi-graphql.netlify.app/.netlify/functions/index with the following query:
+    -Read the data from this graphql endpoint: https://swapi-graphql.netlify.app/.netlify/functions/index with the following query:
 
 query Query {allPlanets{planets{name population terrains climates}}}
 
 ## View the shape of the data here
 
-    - Store the data from the graphql endpoint into the database and create appropriate models
+    -Store the data from the graphql endpoint into the database and create appropriate models
 
-    - Write RESTful Create, Read, Update, and Delete endpoints to interact with the database
+    -Write RESTful Create, Read, Update, and Delete endpoints to interact with the database
