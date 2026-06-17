@@ -1,12 +1,13 @@
 import { Sequelize } from "sequelize"
+import 'dotenv/config';
 
 export const sequelize = new Sequelize({
   dialect: 'postgres',
-  database: 'postgres',
-  username: 'postgres',
-  password: 'postgres',
-  host: '127.0.0.1',
-  port: 5432,
+  database: process.env.DB_NAME || 'postgres',
+  username: process.env.DB_USER || 'postgres',
+  password: process.env.DB_PASSWORD || 'postgres',
+  host: process.env.DB_HOST || '127.0.0.1',
+  port: Number(process.env.DB_PORT) || 5432,
   logging: false,
 });
 
